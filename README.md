@@ -50,12 +50,12 @@ multimodal-chatbot/
 
 ## Setup
 
-- GitHub repo: [link](https://github.com/elsayedelmandoh/multimodal-chatbot)
+- GitHub repo: [link](https://github.com/elsayedelmandoh/csai810-multimodal-chatbot)
 - Hugging Face Space: [link](https://huggingface.co/spaces/elsayedelmandoh/multimodal-chatbot)
 
 ### Clone from GitHub
 ```bash
-git clone https://github.com/elsayedelmandoh/multimodal-chatbot
+git clone https://github.com/elsayedelmandoh/csai810-multimodal-chatbot
 cd multimodal-chatbot
 ```
 
